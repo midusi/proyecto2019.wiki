@@ -5,7 +5,7 @@ La detección de atributos faciales consiste en determinar si una persona tiene 
 ## Métodos
 
 * [FaceNet: A Unified Embedding for Face Recognition and Clustering](https://arxiv.org/abs/1503.03832) Este método es la base para lo que vamos a hacer. La idea es entrenar una red que genere un vector de 128 elementos llamado un "embedding" que sirva para describir caras y compararlas. En base a eso generalmente se entrena un clasificador de caras para identificar personas. Nosotros vamos a usar esta red (o metodología) para detectar atributos.
-    * Tutoriales:
+    * Tutoriales (no interesa la implementación particular sino la idea del embedding):
     * [Building a Facial Recognition Pipeline with Deep Learning in Tensorflow](https://hackernoon.com/building-a-facial-recognition-pipeline-with-deep-learning-in-tensorflow-66e7645015b8)
     * [Modern Face Recognition with Deep Learning](https://medium.com/@ageitgey/machine-learning-is-fun-part-4-modern-face-recognition-with-deep-learning-c3cffc121d78)
     * [Deep face recognition with Keras, Dlib and OpenCV](http://krasserm.github.io/2018/02/07/deep-face-recognition/)
