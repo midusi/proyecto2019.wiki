@@ -37,4 +37,4 @@ La detección de atributos faciales consiste en determinar si una persona tiene 
 
 ### Otros datasets
 * [Primeras impresiones](http://chalearnlap.cvc.uab.es/dataset/20/description/) (ChaLearn 2016) En base a un video de 20s clasificar en 5 categorías de personalidad. 
-
+* [Crossmodal biometric matching](http://www.robots.ox.ac.uk/~vgg/research/CMBiometrics/) Matchea caras con voces pero podemos usar las caras y la anotación de nacionalidad/género.
