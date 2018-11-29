@@ -12,6 +12,7 @@ La detección de atributos faciales consiste en determinar si una persona tiene 
     * [Understanding Facial Recognition Through OpenFace](https://blog.algorithmia.com/understanding-facial-recognition-openface/)
 * [Facenet+atributos](http://personal.ie.cuhk.edu.hk/~ccloy/files/deep_learning_face.pdf)
 * [All-in-one CNN for face analysis](https://ieeexplore.ieee.org/document/7961718) localización y atributos todo en la misma cnn
+* [Universal embeddings from attributes](http://www.cs.cmu.edu/~inigam/assets/uni_embed.pdf) Como el anterior pero con embeddings
  
 
 ## Bases de datos
