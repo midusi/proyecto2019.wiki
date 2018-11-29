@@ -10,7 +10,9 @@ La detección de atributos faciales consiste en determinar si una persona tiene 
     * [Modern Face Recognition with Deep Learning](https://medium.com/@ageitgey/machine-learning-is-fun-part-4-modern-face-recognition-with-deep-learning-c3cffc121d78)
     * [Deep face recognition with Keras, Dlib and OpenCV](http://krasserm.github.io/2018/02/07/deep-face-recognition/)
     * [Understanding Facial Recognition Through OpenFace](https://blog.algorithmia.com/understanding-facial-recognition-openface/)
-
+* [Facenet+atributos](http://personal.ie.cuhk.edu.hk/~ccloy/files/deep_learning_face.pdf)
+* [All-in-one CNN for face analysis](https://ieeexplore.ieee.org/document/7961718) localización y atributos todo en la misma cnn
+ 
 
 ## Bases de datos
 
