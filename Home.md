@@ -21,11 +21,11 @@
 
 
 
-### ChaLearn Faces of the World (FoTW) Track 3: Smiles and Gender
+### [ChaLearn Faces of the World (FoTW) Track 3: Smiles and Gender](https://competitions.codalab.org/competitions/8421#participate-get-data)
 * Muestras: 8000 imágenes
 * Atributos: Género y sonrisa
-* [Link](https://competitions.codalab.org/competitions/8421#participate-get-data)  (requiere registrarse)
-* [link 2](http://chalearnlap.cvc.uab.es/dataset/19/description/#) (requiere registrarse)
+* Requiere registrarse
+* [link 2](http://chalearnlap.cvc.uab.es/dataset/19/description/#) (requiere registrarse también)
 
 
 ### [Expression in the Wild (ExpW)](http://mmlab.ie.cuhk.edu.hk/projects/socialrelation/index.html)
