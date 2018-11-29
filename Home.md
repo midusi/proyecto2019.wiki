@@ -1,5 +1,6 @@
 # Detección de atributos faciales
 
+La detección de atributos faciales consiste en determinar si una persona tiene cierta característica en o alrededor de su cara. Puede ser una particularidad de la cara misma, del pelo, o algún accesorio que tenga puesto. La gran mayoría de atributos son binarios (tiene o no) pero algunos pueden ser numéricos como la edad.
 
 ## Bases de datos
 
