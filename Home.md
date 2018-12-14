@@ -14,6 +14,9 @@ La detección de atributos faciales consiste en determinar si una persona tiene 
 * [All-in-one CNN for face analysis](https://ieeexplore.ieee.org/document/7961718) localización y atributos todo en la misma cnn
 * [Universal embeddings from attributes](http://www.cs.cmu.edu/~inigam/assets/uni_embed.pdf) Como el anterior pero con embeddings
  
+## Librerías
+* [OpenFace](https://cmusatyalab.github.io/openface/) tiene utilidades para reconocimiento de caras pero como parte de pipeline tiene detección de rostros, alineamiento, localización de puntos claves, etc.
+
 
 ## Bases de datos
 
